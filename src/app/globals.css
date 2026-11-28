@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --void-purple: #0B0D17;
+  --midnight-violet: #141829;
+  --deep-indigo: #1A1730;
+  --royal-lavender: #9A78D5;
+  --soft-lilac: #D9C7F2;
+  --dusty-rose: #DCAFCB;
+  --moon-ivory: #F4EFE6;
+  --parchment: #E8D8B9;
+  --muted-silver: #9BA1B4;
+  --antique-gold: #C8A96A;
+}
+
+body {
+  background-color: var(--void-purple);
+  color: var(--moon-ivory);
+  overflow-x: hidden;
+  font-family: 'DM Sans', sans-serif, system-ui;
+}
+
+::selection {
+  background-color: #9A78D5;
+  color: #0B0D17;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0D17;
+}
+::-webkit-scrollbar-thumb {
+  background: #232842;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9A78D5;
+}
+
+/* Editorial matte dark surfaces (Wizarding World inspired) */
+.editorial-card {
+  background: linear-gradient(180deg, rgba(22, 26, 45, 0.85) 0%, rgba(13, 16, 29, 0.92) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.editorial-card-hover {
+  transition: border-color 0.35s ease, transform 0.35s ease, background-color 0.35s ease;
+}
+
+.editorial-card-hover:hover {
+  border-color: rgba(200, 169, 106, 0.4);
+  transform: translateY(-2px);
+}
+
+.glass-panel {
+  background: rgba(18, 21, 38, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-parchment {
+  background: rgba(28, 24, 20, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(232, 216, 185, 0.22);
+}
+
+/* Font classes */
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-garamond {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-caveat {
+  font-family: 'Caveat', cursive;
+}
+
+.font-space {
+  font-family: 'Space Grotesk', monospace, sans-serif;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.03); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 7s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+html.wand-cursor-active,
+html.wand-cursor-active *,
+html.wand-cursor-active *::before,
+html.wand-cursor-active *::after,
+html.wand-cursor-active button,
+html.wand-cursor-active a,
+html.wand-cursor-active input,
+html.wand-cursor-active select,
+html.wand-cursor-active textarea {
+  cursor: none !important;
+}

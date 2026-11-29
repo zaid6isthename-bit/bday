@@ -4,9 +4,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "KANAKVERSE — A Universe of Her Own",
   description: "An interactive, award-winning digital universe crafted for Kanak Tiwari. 100 little reasons. Seven stars. Infinite memories.",
-  icons: {
-    icon: "/favicon.ico",
-  },
 };
 
 export default function RootLayout({

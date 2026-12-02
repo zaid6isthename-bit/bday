@@ -59,8 +59,8 @@ export const RoomOfRequirement: React.FC = () => {
             <p className="text-[11px] font-cinzel tracking-[0.3em] uppercase text-[#C8A96A] mb-2">
               Chamber of Comfort &amp; Letters
             </p>
-            <h1 className="text-3xl sm:text-5xl font-light font-cinzel text-[#F4EFE6] tracking-[0.1em]">
-              THE ROOM OF REQUIREMENT
+            <h1 className="text-5xl sm:text-6xl font-harryp harryp-metallic tracking-[0.04em] leading-none py-1">
+              The Room of Requirement
             </h1>
             <p className="mt-2.5 text-sm sm:text-base text-[#9BA1B4] font-garamond italic">
               &ldquo;Twelve sealed letters for twelve different weather forecasts of the heart.&rdquo;

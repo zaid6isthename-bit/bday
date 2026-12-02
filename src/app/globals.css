@@ -72,7 +72,37 @@ body {
   border: 1px solid rgba(232, 216, 185, 0.22);
 }
 
+@font-face {
+  font-family: 'HarryP';
+  src: url('/fonts/HarryP.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Font classes */
+.font-harryp {
+  font-family: 'HarryP', 'Cinzel', serif;
+}
+
+.harryp-metallic {
+  background: linear-gradient(
+    180deg,
+    #f5f2eb 0%,
+    #d6cfc2 22%,
+    #9f9689 48%,
+    #e2ddd2 62%,
+    #776f63 86%,
+    #b6aea0 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.85))
+    drop-shadow(0 1px 1px rgba(255, 252, 244, 0.16));
+}
+
 .font-cinzel {
   font-family: 'Cinzel', serif;
 }

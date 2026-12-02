@@ -215,8 +215,8 @@ export const GreatHall: React.FC = () => {
         <p className="text-[11px] font-cinzel tracking-[0.3em] uppercase text-[#C8A96A] mb-2">
           The Great Hall of Hogwarts
         </p>
-        <h1 className="text-3xl sm:text-5xl font-light font-cinzel text-[#E8D8B9] tracking-[0.12em]">
-          WIZARDING WORLD OF KANAK
+        <h1 className="text-5xl sm:text-7xl font-harryp harryp-metallic tracking-[0.04em] leading-none py-1">
+          Wizarding World of Kanak
         </h1>
         <p className="mt-2.5 text-sm sm:text-base text-[#9BA1B4] font-garamond italic">
           &ldquo;Happiness can be found, even in the darkest of times, if one only remembers to turn to you.&rdquo;
@@ -642,7 +642,7 @@ export const GreatHall: React.FC = () => {
                     </div>
 
                     <div>
-                      <h2 className="text-3xl sm:text-5xl font-cinzel tracking-[0.2em] uppercase text-[#F4EFE6]">
+                      <h2 className="text-5xl sm:text-7xl font-harryp harryp-metallic tracking-[0.06em] leading-none py-1">
                         {state.sortingHatHouse}
                       </h2>
                       <p className="mt-3 text-sm sm:text-base text-[#9BA1B4] font-garamond italic max-w-lg mx-auto">
